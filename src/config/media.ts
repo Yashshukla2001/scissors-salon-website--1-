@@ -16,8 +16,9 @@
 // ---- Real Scissor's Dewas photography ----
 import artist1 from "@/assets/salon/artist-1.jpg";
 import artist2 from "@/assets/salon/artist-2.jpg";
-import artist3 from "@/assets/salon/artist-3.jpg";
-import artist4 from "@/assets/salon/artist-4.jpg";
+import artist3 from "@/assets/salon/WhatsApp Image 2026-11-21 at 13.35.26.jpeg";
+import artist4 from "@/assets/salon/sandeep verma.jpeg";
+import artist5 from "@/assets/salon/artist-3.jpg";
 import gallery1 from "@/assets/salon/gallery-1.jpg";
 import gallery2 from "@/assets/salon/gallery-2.jpg";
 import gallery3 from "@/assets/salon/gallery-3.jpg";
@@ -30,7 +31,7 @@ import logoMark from "@/assets/logo-mark.png";
 
 export const salon = {
   logo: logoMark,
-  artists: { a1: artist1, a2: artist2, a3: artist3, a4: artist4 },
+  artists: { a1: artist1, a2: artist2, a3: artist3, a4: artist4, a5: artist5 },
   gallery: {
     backwash: gallery1,
     floor: gallery2,
