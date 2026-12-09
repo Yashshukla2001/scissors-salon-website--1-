@@ -18,7 +18,7 @@ export type Artist = {
 export const artists: Artist[] = [
   {
     id: "artist-1",
-    name: "Ankit",
+    name: "Satish Sen",
     role: "Senior Stylist & Studio Lead",
     bio: "Leads the floor at Scissor's with an eye for structure — the artist clients ask for when a cut needs to be exactly right the first time.",
     expertise: ["Precision cutting", "Men's grooming", "Client consultation"],
@@ -27,7 +27,7 @@ export const artists: Artist[] = [
   },
   {
     id: "artist-2",
-    name: "Rahul",
+    name: "Lucky Verma",
     role: "Creative Colour Artist",
     bio: "Thinks in tone and undertone before he thinks in product — balayage, global colour and tricky corrections are where he does his best work.",
     expertise: ["Balayage & global colour", "Grey coverage", "Fashion tones"],
